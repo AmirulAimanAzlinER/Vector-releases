@@ -4,9 +4,9 @@ Download the latest version of Vector from the [Releases](../../releases) page.
 
 ## How to install
 
-1. Go to [Releases](../../releases)
-2. Download `Vector.zip` under the latest version
-3. Unzip it and run `Install Vector.cmd`
+1. Open the [latest Vector release](../../releases/latest).
+2. Under **Assets**, download `Vector-Setup.exe`.
+3. Run the installer and follow the on-screen prompts.
 
 ## Requirements
 
